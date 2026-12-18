@@ -1,11 +1,11 @@
 {
-  "version": "1.1.4",
-  "notes": "Nuevo diseño de SALIX POS, fotos opcionales de productos y mejoras en impresión, respaldos y seguridad. Guarda un respaldo antes de actualizar.",
-  "pub_date": "2026-12-18T01:57:14Z",
+  "version": "1.1.5",
+  "notes": "Se corrigió la restauración de respaldos con facturas antiguas sin cliente ni tipo de pago. Guarda una copia de seguridad antes de actualizar.",
+  "pub_date": "2026-12-18T02:39:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVVdETGJjZGdzVkNUSncyckNyUTJrbkhRU0thOHJ0VS90NUYvUFJ3Q3VvekZLSHE5cVpWT1hKTHYrWnV1U0ZuNjdTTWtTaGV5aXo0aEZlUDRVVng0Rk4wUzE5VWcvc3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU4OTk1CWZpbGU6U0FMSVguUE9TXzEuMS40X3g2NC1zZXR1cC5uc2lzLnppcAprSCsvRU1FYWREcC9GWCtva21DYU9OM0lheWozOUVDSkVoN0hJOHFGN2M0d09PYkhlcnJJbEdVZVZzbzh1SDc2cDViWnBBRGVZa1V6MklXYjZrWnNDdz09Cg==",
-      "url": "https://github.com/rosalybt/SALIX/releases/download/v1.1.4/SALIX.POS_1.1.4_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVVdETGJjZGdzVkhZUmVOSlBhQU0wVTRWUlhPVlFGZG02T09EemdJenBkRHhpcDVxTnZEY3Y0NlZzSDhZTktSaW1HbjV0RFVvQ1VUVWJaWUdwRVF0TVpQOGw5NnVxMndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYxNTYzCWZpbGU6U0FMSVguUE9TXzEuMS41X3g2NC1zZXR1cC5uc2lzLnppcApGQXRwZTlrNHVJbE1MNXVzRitEWDYzaThsaVQrRWJWekk2aEkyK0JYZTgrU2hiWkNVdC93QU1rbWp0TXRGbnl6OWpJTmtCY1dpdkZNMlZ1VEtOeG1CUT09Cg==",
+      "url": "https://github.com/rosalybt/SALIX/releases/download/v1.1.5/SALIX.POS_1.1.5_x64-setup.nsis.zip"
     }
   }
 }
