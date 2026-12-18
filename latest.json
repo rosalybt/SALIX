@@ -1,11 +1,11 @@
 {
-  "version": "1.1.3",
-  "notes": "fondo de apertura se ve en el ticket como parte de la cuenta del efectivo",
-  "pub_date": "2026-10-30T01:57:13Z",
+  "version": "1.1.4",
+  "notes": "Nuevo diseño de SALIX POS, fotos opcionales de productos y mejoras en impresión, respaldos y seguridad. Guarda un respaldo antes de actualizar.",
+  "pub_date": "2026-12-18T01:57:14Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVVdETGJjZGdzVklWYnZaTkxIZklOMzZ3V3FDOE00RGNEdGppRGpaOWlyU0tIUXo0RlhJd0VXYVByR0JYMG5lOExZaFZWQmdlQk16TitYWWpRVHRVVEZDWUtUdUZGT1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNDEzNTE4CWZpbGU6U0FMSVggUE9TXzEuMS4zX3g2NC1zZXR1cC5uc2lzLnppcApJZ0JvZFo0RTZPL2pJelNVZUFCSnhkcmRnUXk3dFJxY2J0VXpneEJHWlVlVTh3V0liRitCL0NHckhBOVpoYXBSUFAxejQrOFhVV0krRThMdkk5OVlBdz09Cg==",
-      "url": "https://github.com/rosalybt/SALIX/releases/download/v1.1.3/SALIX.POS_1.1.3_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVVdETGJjZGdzVkNUSncyckNyUTJrbkhRU0thOHJ0VS90NUYvUFJ3Q3VvekZLSHE5cVpWT1hKTHYrWnV1U0ZuNjdTTWtTaGV5aXo0aEZlUDRVVng0Rk4wUzE5VWcvc3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTU4OTk1CWZpbGU6U0FMSVguUE9TXzEuMS40X3g2NC1zZXR1cC5uc2lzLnppcAprSCsvRU1FYWREcC9GWCtva21DYU9OM0lheWozOUVDSkVoN0hJOHFGN2M0d09PYkhlcnJJbEdVZVZzbzh1SDc2cDViWnBBRGVZa1V6MklXYjZrWnNDdz09Cg==",
+      "url": "https://github.com/rosalybt/SALIX/releases/download/v1.1.4/SALIX.POS_1.1.4_x64-setup.nsis.zip"
     }
   }
 }
