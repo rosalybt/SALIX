@@ -1,11 +1,11 @@
 {
-  "version": "1.1.8",
-  "notes": "Los administradores con permisos del rol acceden al Panel y a Auditoría. Las listas guardadas se conservan. Puedes agregar ambos accesos desde Usuarios del Sistema. Guarda un respaldo antes de actualizar.",
-  "pub_date": "2026-12-27T13:58:01Z",
+  "version": "1.1.9",
+  "notes": "Puedes preparar varios descuentos por artículo y confirmarlos juntos con Aplicar. Cancelar conserva el carrito sin cambios. Guarda un respaldo antes de actualizar.",
+  "pub_date": "2026-12-27T14:14:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVVdETGJjZGdzVkRpaE56aGdiSUpqSzNRWXNSY1pqRXVzSUd6VXRDemdjSkFvT1RqakdzQkJucStYMjAwVDRtTVVuMmxERUMzM0lGUmFzZHYyZXQyRFJMYUNqRDl4ckFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzc5ODgxCWZpbGU6U0FMSVguUE9TXzEuMS44X3g2NC1zZXR1cC5uc2lzLnppcAoydzlLQXV0bklDN0F1UXlOMlZqMFFSYk1PSmhvMC9VQ2cxMWVIUmpXNkpvdmhZcGlUWWs3NDlNN2M1NlRQeVpQY1NWZjU1Z3g3S0kzV1lnRVpoOE9BQT09Cg==",
-      "url": "https://github.com/rosalybt/SALIX/releases/download/v1.1.8/SALIX.POS_1.1.8_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTVVdETGJjZGdzVkQzdHZmWGxicDQwNExoc21FVU9kNzZwMng1ZlBVYllxbW5uaHV5cHQ5WWF4bS9YM0l3OE84SFBrZ1d3b3lPRHZPSjR1cllnQk41QUNwMiswblZxY0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzgwODc4CWZpbGU6U0FMSVguUE9TXzEuMS45X3g2NC1zZXR1cC5uc2lzLnppcApWZzQ2a3c3VmNNWWlMSWtvZWlJZ2xLQm54M1NDRU1RS2NKcFlGM056amptaGY5UnkzRW9oK1ZMSGNHa3pPcnZVdG02ajNERXpLQVovdG5Za3hITWtEdz09Cg==",
+      "url": "https://github.com/rosalybt/SALIX/releases/download/v1.1.9/SALIX.POS_1.1.9_x64-setup.nsis.zip"
     }
   }
 }
